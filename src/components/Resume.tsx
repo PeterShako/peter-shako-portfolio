@@ -1,13 +1,13 @@
 const TIMELINE = [
   {
-    year: "2022 — Present",
-    title: "UNC TV — Producer / Director / Editor / Camera",
-    desc: "Four-year run across live and recorded production: 19+ directing, 25+ producing, 20+ editing, 25+ camera credits.",
-  },
-  {
     year: "2022 — 2026",
     title: "University of Nairobi",
     desc: "Bachelor of Arts, Broadcast Production (final year, graduating September 2026).",
+  },
+  {
+    year: "2022 — Present",
+    title: "UNC TV — Producer / Director / Editor / Camera",
+    desc: "Four-year run across live and recorded production: 19+ directing, 25+ producing, 20+ editing, 25+ camera credits.",
   },
   {
     year: "2025",
@@ -26,6 +26,16 @@ const TIMELINE = [
   },
   {
     year: "July 2026",
+    title: "BBC Camera Operator",
+    desc: "Served as the BBC camera operator for the Future of Journalism Festival that took place at the University of Nairobi.",
+  },
+  {
+    year: "July - September2026",
+    title: "BNI Nairobi South - Graphic Designer & Content Prodicer",
+    desc: "Served as the BBC camera operator for the Future of Journalism Festival that took place at the University of Nairobi.",
+  },
+  {
+    year: "August 2026",
     title: "BBC Camera Operator",
     desc: "Served as the BBC camera operator for the Future of Journalism Festival that took place at the University of Nairobi.",
   },
