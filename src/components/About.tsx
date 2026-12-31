@@ -72,14 +72,6 @@ export default function About() {
           </div>
 
           <div className="mt-8 flex flex-wrap gap-3">
-            <a
-              href="/cv.pdf"
-              target="_blank"
-              rel="noreferrer"
-              className="px-7 py-3 rounded-full bg-[var(--coral)] text-[#0b0c10] text-xs font-semibold tracking-[0.1em] uppercase hover:bg-[var(--coral-2)] transition-colors"
-            >
-              Download CV
-            </a>
             {SOCIALS.map((s) => (
               <a
                 key={s.label}
