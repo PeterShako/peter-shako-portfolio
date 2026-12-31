@@ -10,13 +10,13 @@ import { FaClapperboard, FaPalette, FaCode, FaInstagram, FaCalendar, FaCamera } 
   {
     icon: FaPalette,
     title: "Post-Production",
-    desc: "Editing, color grading and audio finishing that takes raw footage to festival-ready cuts.",
+    desc: "Editing, color grading and audio finishing that takes raw footage to compelling stories.",
     tags: ["Premiere Pro", "DaVinci Resolve", "Color Grading", "iZotope RX", "Motion Graphics"],
   },
   {
     icon: FaCamera,
     title: "Photography",
-    desc: "Capturing striking visual stories, behind-the-scenes moments, and festival-ready stills with an eye for composition.",
+    desc: "Capturing striking visual stories, behind-the-scenes moments, and stills with an eye for composition.",
     tags: ["Still Photography", "Composition", "Lighting", "Visual Storytelling", "Editing"],
   },
   {

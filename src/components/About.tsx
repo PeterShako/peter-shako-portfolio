@@ -9,6 +9,14 @@ const INFO = [
   { label: "Ambition", value: "Airbus A380 Pilot" },
 ];
 
+const SOCIALS = [
+  { label: "GitHub", href: "https://github.com/PeterShako" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/peter-shako-07335a315/" },
+  { label: "YouTube", href: "https://youtube.com/@techxplore-pete" },
+  { label: "Instagram", href: "https://www.instagram.com/petershako_" },
+  { label: "TikTok", href: "https://www.tiktok.com/@peter_shako" },
+];
+
 export default function About() {
   return (
     <section id="about" className="bg-[var(--panel)] py-24 px-5 sm:px-8">
@@ -63,7 +71,7 @@ export default function About() {
             ))}
           </div>
 
-          <div className="mt-8 flex flex-wrap gap-4">
+          <div className="mt-8 flex flex-wrap gap-3">
             <a
               href="/cv.pdf"
               target="_blank"
@@ -72,24 +80,17 @@ export default function About() {
             >
               Download CV
             </a>
-            <div className="flex gap-3">
+            {SOCIALS.map((s) => (
               <a
-                href="https://github.com/PeterShako"
+                key={s.label}
+                href={s.href}
                 target="_blank"
                 rel="noreferrer"
                 className="px-5 py-3 rounded-full border border-white/20 text-xs font-semibold tracking-[0.1em] uppercase hover:border-[var(--coral)] hover:text-[var(--coral)] transition-colors"
               >
-                GitHub
+                {s.label}
               </a>
-              <a
-                href="https://www.linkedin.com/in/peter-shako-07335a315/"
-                target="_blank"
-                rel="noreferrer"
-                className="px-5 py-3 rounded-full border border-white/20 text-xs font-semibold tracking-[0.1em] uppercase hover:border-[var(--coral)] hover:text-[var(--coral)] transition-colors"
-              >
-                LinkedIn
-              </a>
-            </div>
+            ))}
           </div>
         </div>
       </div>
