@@ -29,15 +29,15 @@ const TIMELINE = [
     title: "BBC Camera Operator",
     desc: "Served as the BBC camera operator for the Future of Journalism Festival that took place at the University of Nairobi.",
   },
-  {
-    year: "July - September2026",
-    title: "BNI Nairobi South - Graphic Designer & Content Prodicer",
-    desc: "Served as the BBC camera operator for the Future of Journalism Festival that took place at the University of Nairobi.",
+ {
+    year: "July – September 2026",
+    title: "BNI Nairobi South – Graphic Designer & Content Producer",
+    desc: "Led visual branding and multimedia content production for BNI Nairobi South, designing digital graphics, promotional assets, and chapter media tailored to engage business leaders and elevate brand visibility.",
   },
   {
     year: "August 2026",
-    title: "BBC Camera Operator",
-    desc: "Served as the BBC camera operator for the Future of Journalism Festival that took place at the University of Nairobi.",
+    title: "Media Person, LSK Annual Conference",
+    desc: "Provided on-ground media coverage and visual documentation for the Law Society of Kenya (LSK) Annual Conference, capturing keynotes, panel sessions, and event highlights for broadcast and digital distribution.",
   },
   {
     year: "September - October 2026",
