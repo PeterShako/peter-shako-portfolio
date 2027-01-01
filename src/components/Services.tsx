@@ -41,7 +41,7 @@ const SERVICES = [
     title: "Technical Lead & Festival Organization",
     desc: "Coordinating technical pipelines, managing live streams, and organizing film festival showcases.",
     tags: ["Event Coordination", "Live Streaming", "Technical Direction", "Festival Management"],
-    // no href: icon stays non-clickable
+    href: "https://uonbi.ac.ke/news/living-through-change-3rd-edition-vuka-film-festival-and-launch-africa-media-innovation-lab",// no href: icon stays non-clickable
   },
 ];
 
