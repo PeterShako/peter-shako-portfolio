@@ -20,7 +20,7 @@ const SERVICES = [
     title: "Photography",
     desc: "Capturing striking visual stories, behind-the-scenes moments, and stills with an eye for composition.",
     tags: ["Still Photography", "Composition", "Lighting", "Visual Storytelling", "Editing"],
-    href: "#gallery", // internal
+    href: "#photos", // internal
   },
   {
     icon: FaInstagram,
